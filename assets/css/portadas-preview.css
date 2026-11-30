@@ -155,3 +155,15 @@ a{color:inherit;text-decoration:none}
 .tb-in{height:88px}
 .tb-logo img{height:58px}
 @media(max-width:900px){.tb-in{height:72px}.tb-logo img{height:46px}}
+.tb-cta{display:flex;gap:10px;align-items:center}
+.btn-mail{border:1px solid var(--bd2);color:var(--tx)}
+.btn-mail:hover{background:rgba(91,184,255,.08)}
+.tb-nav{gap:18px}
+.cta-in{flex-wrap:wrap}
+.cta-mail{width:100%;font-size:14px;color:var(--tx2);margin-top:-8px}
+.cta-mail a{color:var(--ac2);font-weight:600}
+
+.tb-in{gap:22px}
+.tb-nav{gap:16px;font-size:14px;white-space:nowrap}
+@media(max-width:1280px){.btn-mail span{display:none}.btn-mail{padding:9px 12px}}
+@media(min-width:1201px) and (max-width:1280px){.tb-nav{gap:14px}}
