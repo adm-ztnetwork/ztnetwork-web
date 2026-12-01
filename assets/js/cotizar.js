@@ -1,14 +1,21 @@
 // Formulario de cotización (/adobe, /teamviewer).
-// Envía a /api/cotizar (Odoo CRM + aviso a contacto@ztnetwork.cl).
-// Si el servicio no responde, abre el correo del visitante como respaldo.
+// Envía la solicitud por Web3Forms a contacto@ztnetwork.cl.
+// Si no hay access key o el servicio falla, abre el correo del visitante como respaldo.
 (function () {
+  var LABELS = { empresa: "Empresa", rut: "RUT", nombre: "Nombre y cargo", correo: "Correo",
+    producto: "Producto", cantidad: "Cantidad", tipo: "Tipo", msg: "Comentario" };
+
+  function fields(form) {
+    var d = new FormData(form), out = {};
+    Object.keys(LABELS).forEach(function (k) { var v = d.get(k); if (v) out[k] = String(v).trim(); });
+    return out;
+  }
+
   function mailto(form, brand) {
-    var d = new FormData(form), body = "Solicitud de cotización " + brand + "\r\n\r\n";
-    d.forEach(function (v, k) {
-      if (v && k !== "website") body += k.charAt(0).toUpperCase() + k.slice(1) + ": " + v + "\r\n";
-    });
+    var f = fields(form), body = "Solicitud de cotización " + brand + "\r\n\r\n";
+    Object.keys(f).forEach(function (k) { body += LABELS[k] + ": " + f[k] + "\r\n"; });
     location.href = "mailto:contacto@ztnetwork.cl?subject=" +
-      encodeURIComponent("Cotización " + brand + " – " + (d.get("empresa") || "")) +
+      encodeURIComponent("Cotización " + brand + " – " + (f.empresa || "")) +
       "&body=" + encodeURIComponent(body);
   }
 
@@ -18,41 +25,49 @@
     p.textContent = text;
   }
 
+  function fallback(form, brand, btn) {
+    btn.disabled = false;
+    btn.textContent = "Enviar solicitud de cotización";
+    status(form, "err", "No pudimos enviarla en este momento. Se abrirá tu correo con la solicitud lista para enviar a contacto@ztnetwork.cl.");
+    setTimeout(function () { mailto(form, brand); }, 1200);
+  }
+
   document.querySelectorAll("form.qf").forEach(function (form) {
     form.addEventListener("submit", function (e) {
       e.preventDefault();
       var brand = form.getAttribute("data-brand");
+      var key = form.getAttribute("data-key");
       var btn = form.querySelector("button[type=submit]");
-      var d = new FormData(form), payload = { marca: brand, acepta: form.querySelector("[name=acepta]").checked };
-      d.forEach(function (v, k) { if (k !== "acepta") payload[k] = v; });
+      if (form.querySelector("[name=botcheck]").checked) return; // robot
+
+      if (!key) { mailto(form, brand); return; }
+
+      var f = fields(form), payload = {
+        access_key: key,
+        subject: "Web · " + brand + " — " + (f.empresa || ""),
+        from_name: "Sitio ztnetwork.cl",
+        replyto: f.correo,
+        botcheck: false,
+        "Marca": brand
+      };
+      Object.keys(f).forEach(function (k) { payload[LABELS[k]] = f[k]; });
+      payload["Consentimiento"] = "Aceptó la política de privacidad y compartir datos con fabricante/distribuidor para cotizar";
 
       btn.disabled = true;
       btn.textContent = "Enviando…";
-      fetch("/api/cotizar", {
+      fetch("https://api.web3forms.com/submit", {
         method: "POST",
-        headers: { "content-type": "application/json" },
+        headers: { "Content-Type": "application/json", "Accept": "application/json" },
         body: JSON.stringify(payload)
       })
-        .then(function (r) { return r.json().catch(function () { return {}; }).then(function (j) { return { r: r, j: j }; }); })
-        .then(function (x) {
-          if (x.r.ok && x.j.ok) {
-            form.reset();
-            btn.textContent = "Solicitud enviada ✓";
-            status(form, "ok", "¡Gracias! Recibimos tu solicitud y te responderemos en 24 horas hábiles.");
-          } else if (x.r.status === 400) {
-            btn.disabled = false;
-            btn.textContent = "Enviar solicitud de cotización";
-            status(form, "err", "Revisa los datos del formulario: hay un campo incompleto o el correo no es válido.");
-          } else {
-            throw new Error("servicio");
-          }
+        .then(function (r) { return r.json(); })
+        .then(function (j) {
+          if (!j || !j.success) throw new Error("web3forms");
+          form.reset();
+          btn.textContent = "Solicitud enviada ✓";
+          status(form, "ok", "¡Gracias! Recibimos tu solicitud y te responderemos en 24 horas hábiles.");
         })
-        .catch(function () {
-          btn.disabled = false;
-          btn.textContent = "Enviar solicitud de cotización";
-          status(form, "err", "No pudimos enviarla en este momento. Se abrirá tu correo con la solicitud lista para enviar a contacto@ztnetwork.cl.");
-          setTimeout(function () { mailto(form, brand); }, 1200);
-        });
+        .catch(function () { fallback(form, brand, btn); });
     });
   });
 })();

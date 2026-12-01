@@ -30,7 +30,7 @@
 <section class="sec alt"><div class="wrap"><h2>Cómo cotizamos</h2><div class="st-g"><div class="st"><b>1</b><h4>Nos cuentas tu caso</h4><p>Cuántas personas dan soporte a la vez, a cuántos equipos se conectan y si necesitan acceso desatendido.</p></div><div class="st"><b>2</b><h4>Validamos con TeamViewer</h4><p>Cada cotización se registra con el fabricante usando el correo del usuario final, para evitar cuentas duplicadas.</p></div><div class="st"><b>3</b><h4>Recibes tu cotización</h4><p>En 24 horas hábiles, con valores netos en pesos y la licencia exacta que necesitas.</p></div><div class="st"><b>4</b><h4>Activación</h4><p>Confirmado el pago, la licencia queda activa a nombre de tu empresa y te ayudamos con la configuración inicial.</p></div></div></div></section>
 <section class="sec" id="cotizar"><div class="wrap q-wrap"><div><h2>Cotiza TeamViewer</h2><p class="q-lead">Para validar el precio con el fabricante necesitamos el correo del usuario final y cuántas conexiones simultáneas requieres.</p>
 <div class="fq"><details><summary>¿TeamViewer tiene precio fijo?</summary><p>No. TeamViewer valida el precio de cada oportunidad, por eso lo confirmamos con el fabricante antes de enviarte la cotización.</p></details><details><summary>¿Qué es un canal?</summary><p>Es una conexión simultánea: si dos técnicos se conectan al mismo tiempo, necesitas 2 canales.</p></details><details><summary>¿Puedo renovar mi licencia actual con ustedes?</summary><p>Sí. Indícanos el correo de la cuenta TeamViewer actual y gestionamos la renovación o el cambio de plan.</p></details><details><summary>¿Sirve para dar soporte a celulares?</summary><p>Sí, con el add-on para dispositivos móviles (iOS y Android).</p></details></div></div>
-<form class="qf" data-brand="TeamViewer">
+<form class="qf" data-brand="TeamViewer" data-key="">
 <div class="qf-g">
  <label>Empresa (razón social)<input name="empresa" required></label>
  <label>RUT empresa<input name="rut" required placeholder="76.123.456-7"></label>
@@ -41,12 +41,12 @@
  <label>¿Es renovación?<select name="tipo"><option>Licencia nueva</option><option>Renovación</option><option>No estoy seguro</option></select></label>
  <label class="full">Comentario (opcional)<textarea name="msg" rows="3" placeholder="Ej.: hoy usamos otra herramienta, necesitamos SSO, etc."></textarea></label>
 </div>
-<label class="qf-hp" aria-hidden="true">No llenar<input name="website" tabindex="-1" autocomplete="off"></label>
+<label class="qf-hp" aria-hidden="true">No llenar<input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off"></label>
 <label class="qf-ok"><input type="checkbox" name="acepta" required><span>Acepto la <a href="/privacidad" target="_blank">política de privacidad</a> y que ZT Network comparta estos datos con el fabricante y su distribuidor autorizado solo para cotizar y registrar las licencias.</span></label>
 <button class="btn btn-pri" type="submit">Enviar solicitud de cotización</button>
 <p class="qf-st" role="status" aria-live="polite"></p>
 <p class="qf-n">Tu solicitud llega directo a nuestro equipo comercial. Respondemos en 24 horas hábiles.</p>
-</form></div></section><script src="/assets/js/cotizar.js?v=1" defer></script><footer class="ft"><div class="wrap ft-in">
+</form></div></section><script src="/assets/js/cotizar.js?v=2" defer></script><footer class="ft"><div class="wrap ft-in">
  <div><img src="/assets/brand/logo-hero.png" alt="ZT Network" class="ft-logo"><p>ZTNETWORK LIMITADA · RUT 78.419.384-5<br>Antonio Bellet 193, Of. 302, Providencia, Santiago</p></div>
  <div><b>Contacto</b><p><a href="mailto:contacto@ztnetwork.cl">contacto@ztnetwork.cl</a><br><a href="https://wa.me/56974679583?text=Hola%20ZT%20Network%2C%20me%20gustar%C3%ADa%20cotizar">+56 9 7467 9583</a></p></div>
  <div><b>Legal</b><p><a href="/privacidad">Política de privacidad</a><br><a href="mailto:contacto@ztnetwork.cl?subject=Derechos%20datos%20personales">Ejercer tus derechos (Ley 21.719)</a></p></div>
