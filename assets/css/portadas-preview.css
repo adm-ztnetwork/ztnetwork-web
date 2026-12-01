@@ -245,3 +245,10 @@ a{color:inherit;text-decoration:none}
 .ap-g.four .ap{flex-direction:column}
 @media(max-width:1000px){.pl-g,.st-g,.ap-g.four{grid-template-columns:1fr 1fr}.q-wrap{grid-template-columns:1fr}}
 @media(max-width:600px){.pl-g,.pl-g.two,.st-g,.wh-g,.ap-g,.ap-g.four,.qf-g{grid-template-columns:1fr}.wh{flex-direction:column;align-items:flex-start}}
+.pt2{height:132px}
+.pt2-logo{height:56px}
+.bc-logo{height:58px}
+.bh-brand.badge{margin-bottom:30px}
+.bh-brand.badge img{border-radius:4px}
+.ap.noic{padding-left:18px}
+@media(max-width:600px){.pt2-logo img[src*="adobe-certified"]{max-height:54px!important;height:54px!important}}

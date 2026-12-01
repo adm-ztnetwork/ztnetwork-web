@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_2" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 234 234">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #eb1000;
+      }
+
+      .cls-2 {
+        fill: #fff;
+      }
+    </style>
+  </defs>
+  <g id="Surfaces">
+    <g id="Corporate_Red" data-name="Corporate Red">
+      <g id="Outline_no_shadow_copy_14" data-name="Outline no shadow copy 14">
+        <rect class="cls-1" width="234" height="234" rx="41.97" ry="41.97"/>
+      </g>
+    </g>
+  </g>
+  <g id="Outlined_Mnemonics_Logos" data-name="Outlined Mnemonics &amp;amp; Logos">
+    <g id="Fi">
+      <g>
+        <path class="cls-2" d="M59.27,62.03h78.73v25.6h-48.78v18.51h43.15v25.6h-43.15v38.16h-29.95V62.03Z"/>
+        <path class="cls-2" d="M148.33,85.86h28.17v84.04h-28.17v-84.04Z"/>
+      </g>
+      <path class="cls-2" d="M167.37,70.16l10.04,2.26c3.95.89,6.69-3.84,3.94-6.81l-6.98-7.55c-.92-1-1.29-2.37-.99-3.7l2.26-10.02c.89-3.94-3.85-6.67-6.83-3.93l-7.57,6.96c-1,.91-2.38,1.29-3.71.99l-10.04-2.26c-3.95-.89-6.69,3.84-3.94,6.81l6.98,7.55c.92,1,1.29,2.37.99,3.7l-2.26,10.02c-.89,3.94,3.85,6.67,6.83,3.93l7.57-6.96c1-.91,2.38-1.29,3.71-.99Z"/>
+    </g>
+  </g>
+</svg>
