@@ -297,3 +297,6 @@ a{color:inherit;text-decoration:none}
  .tb-nav::-webkit-scrollbar{display:none}
  .tb-nav a{flex:0 0 auto}
 }
+/* portada B: 5 cifras */
+.how-g.how-5{grid-template-columns:repeat(5,1fr)}
+@media(max-width:900px){.how-g.how-5{grid-template-columns:1fr 1fr}}
