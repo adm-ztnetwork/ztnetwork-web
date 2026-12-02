@@ -1,0 +1,46 @@
+{
+  "_nota": "Avisos de la franja superior. tipo: alerta (rojo), ley (cian), stock (verde), licencia (azul). Fechas AAAA-MM-DD; el aviso se muestra desde 'desde' hasta 'hasta' inclusive y desaparece solo al vencer.",
+  "rotacion_segundos": 7,
+  "avisos": [
+    {
+      "id": "fortinet-parches-mensuales",
+      "tipo": "alerta",
+      "etiqueta": "Seguridad",
+      "texto": "Fortinet publica parches de seguridad cada mes. ¿Tu FortiGate está al día?",
+      "cta": "Te ayudamos a revisarlo",
+      "href": "https://wa.me/56974679583?text=Hola%20ZT%20Network%2C%20quiero%20revisar%20si%20mi%20FortiGate%20est%C3%A1%20actualizado",
+      "desde": "2026-12-01",
+      "hasta": "2026-12-31"
+    },
+    {
+      "id": "ley-21719",
+      "tipo": "ley",
+      "etiqueta": "Ley 21.719",
+      "texto": "Nueva ley de datos personales: prepara tu red y tus procesos antes de que entre en vigencia.",
+      "cta": "Conversemos",
+      "href": "https://wa.me/56974679583?text=Hola%20ZT%20Network%2C%20quiero%20conversar%20sobre%20la%20Ley%2021.719",
+      "desde": "2026-12-01",
+      "hasta": "2027-01-31"
+    },
+    {
+      "id": "stock-fg50g",
+      "tipo": "stock",
+      "etiqueta": "Stock",
+      "texto": "FortiGate-50G con entrega inmediata: $651.286 IVA incluido.",
+      "cta": "Ver stock",
+      "href": "/stock-disponible",
+      "desde": "2026-12-01",
+      "hasta": "2026-12-10"
+    },
+    {
+      "id": "renovacion-licencias",
+      "tipo": "licencia",
+      "etiqueta": "Licencias",
+      "texto": "¿Tu licencia FortiGate vence pronto? Renuévala sin cortes de servicio.",
+      "cta": "Cotizar renovación",
+      "href": "/licencias-fortinet",
+      "desde": "2026-12-01",
+      "hasta": "2027-03-31"
+    }
+  ]
+}
