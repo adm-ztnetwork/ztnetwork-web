@@ -313,3 +313,7 @@ a{color:inherit;text-decoration:none}
 @media(max-width:1200px){.pl-g.four{grid-template-columns:1fr 1fr}}
 @media(max-width:600px){.pl-g.four{grid-template-columns:1fr}}
 .bh-brand .ms-word{font-size:30px}
+/* validación RUT */
+.qf input.qf-bad{border-color:#ff5a5a;outline-color:#ff5a5a}
+.qf-hint{font-size:12.5px;color:#ff8a8a;min-height:0}
+.qf-hint:empty{display:none}
