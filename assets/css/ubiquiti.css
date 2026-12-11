@@ -11,7 +11,7 @@
 .ub-g{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
 .ub-c{display:flex;flex-direction:column;border:1px solid var(--bd);border-radius:16px;background:var(--card);overflow:hidden;transition:.2s}
 .ub-c:hover{border-color:var(--bd2);transform:translateY(-2px)}
-.ub-img{background:radial-gradient(circle at 50% 40%,#2C4C80 0%,#142645 75%);height:190px;display:grid;place-items:center;padding:16px}
+.ub-img{display:grid;background:radial-gradient(circle at 50% 40%,#2C4C80 0%,#142645 75%);height:190px;display:grid;place-items:center;padding:16px}
 .ub-img img{max-width:100%;max-height:158px;width:auto;height:auto;object-fit:contain}
 .ub-b{display:flex;flex-direction:column;gap:8px;padding:16px 16px 18px;flex:1}
 .ub-sku{align-self:flex-start;font-size:11.5px;font-weight:600;letter-spacing:.03em;color:#9CC8FF;background:rgba(0,111,255,.14);border:1px solid rgba(0,111,255,.32);border-radius:6px;padding:3px 8px}
@@ -28,3 +28,45 @@
 @media(max-width:1100px){.ub-g{grid-template-columns:repeat(3,1fr)}}
 @media(max-width:800px){.ub-g{grid-template-columns:1fr 1fr}}
 @media(max-width:480px){.ub-g{grid-template-columns:1fr}}
+
+/* v2: tarjetas con detalle + WhatsApp/correo */
+.ub-b h3 a:hover{color:var(--ac2)}
+.ub-more{font-size:13px;font-weight:600;color:var(--ac2);white-space:nowrap}
+.ub-cta{display:flex;gap:8px;margin-top:10px}
+.ub-cta .btn{flex:1;justify-content:center;gap:6px;padding-left:10px;padding-right:10px}
+.ub-cta.big .btn{flex:0 1 auto;padding:13px 22px}
+.btn svg{flex:0 0 auto}
+/* detalle de producto */
+.ub-crumb{padding-top:22px;font-size:13.5px;color:var(--mu)}
+.ub-crumb a{color:var(--tx2)}.ub-crumb a:hover{color:#fff}
+.ub-pd{padding-top:26px}
+.ub-pd-g{display:grid;grid-template-columns:1.05fr .95fr;gap:44px;align-items:start}
+.ub-gal{min-width:0}
+.ub-main{display:grid;place-items:center;width:100%;aspect-ratio:1/1;border:1px solid var(--bd);border-radius:18px;background:#F2F4F7;padding:26px;cursor:zoom-in}
+.ub-main img{max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain}
+.ub-ths{display:flex;gap:10px;margin-top:12px;overflow-x:auto;padding-bottom:4px}
+.ub-th{flex:0 0 auto;width:78px;height:78px;border-radius:12px;border:2px solid transparent;background:#F2F4F7;padding:6px;cursor:pointer;display:grid;place-items:center}
+.ub-th img{max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain}
+.ub-th.on{border-color:#006FFF}
+.ub-info h1{font-size:34px;line-height:1.15;margin:10px 0 12px}
+.ub-desc{color:var(--tx2);font-size:16.5px;margin-bottom:14px}
+.ub-pbox{margin:22px 0 18px;padding:16px 18px;border:1px solid var(--bd);border-radius:14px;background:var(--card);display:flex;flex-direction:column;gap:4px}
+.ub-pbox .ub-p{font-size:18px;font-weight:700;color:var(--tx)}
+.ub-pbox small{color:var(--mu);font-size:12.5px}
+.ub-note{color:var(--mu);font-size:13px;margin-top:12px}
+.ub-spec{width:100%;border-collapse:collapse;margin-top:18px;font-size:14.5px}
+.ub-spec th,.ub-spec td{text-align:left;padding:11px 14px;border-bottom:1px solid var(--bd);vertical-align:top}
+.ub-spec th{width:34%;color:var(--tx2);font-weight:500}
+.ub-spec tr:nth-child(odd){background:rgba(255,255,255,.025)}
+.ub-h3{font-size:18px;margin:30px 0 12px}
+.ub-feat{display:flex;flex-wrap:wrap;gap:8px}
+.ub-feat span{font-size:13px;color:var(--tx2);border:1px solid var(--bd);border-radius:999px;padding:5px 12px;background:rgba(255,255,255,.03)}
+.ub-src{color:var(--mu);font-size:12.5px;margin-top:20px}
+.ub-back{margin-top:24px}.ub-back a{color:var(--ac2);font-weight:600}
+.ub-lb{position:fixed;inset:0;z-index:100;background:rgba(3,8,20,.92);display:grid;place-items:center;padding:24px}
+.ub-lb[hidden]{display:none}
+.ub-lb img{max-width:min(92vw,1100px);max-height:88vh;background:#F2F4F7;border-radius:14px;padding:20px}
+.ub-lb-x{position:absolute;top:16px;right:20px;font-size:34px;line-height:1;color:#fff;background:none;border:0;cursor:pointer}
+@media(max-width:900px){.ub-pd-g{grid-template-columns:1fr;gap:26px}.ub-info h1{font-size:28px}}
+@media(max-width:480px){.ub-cta{flex-direction:column}.ub-spec th{width:42%}}
+.ub-cta .btn-mail span,.hero-b .btn span,.q-wrap .btn span{display:inline!important}
