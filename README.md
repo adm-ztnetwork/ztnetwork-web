@@ -52,3 +52,10 @@ git push origin main
 ## Contacto
 - contacto@ztnetwork.cl
 - WhatsApp: +56 9 7467 9583
+
+## Catálogo Ubiquiti (/ubiquiti)
+
+- Página: `ubiquiti.html` (tarjetas estáticas para SEO, filtro por categoría y formulario de cotización).
+- Imágenes: `assets/productos/ubiquiti/<modelo>.webp` (600×600, fondo transparente, tomadas de la tienda oficial de Ubiquiti).
+- Precios (versión 2): editar solo `data/ubiquiti.json`. Por cada SKU completar `precio_clp` (entero, IVA incluido) y `stock` (`stock`, `pedido` o `consultar`), y la fecha en `actualizado`. Si `precio_clp` es `null`, la tarjeta muestra "Precio a consultar". El archivo está fuera de `/assets` para no quedar en la caché de un año.
+- Microsoft: el link del menú y las tarjetas de la portada están reservados como comentarios HTML (`Reservado Microsoft`) en `index.html`, `adobe.html`, `teamviewer.html` y `ubiquiti.html`. Al activarlos, quitar `pt2-wide` a la tarjeta de Ubiquiti en la portada.

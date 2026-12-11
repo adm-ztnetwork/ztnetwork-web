@@ -1,0 +1,262 @@
+{
+ "_info": "Catálogo Ubiquiti de /ubiquiti. Versión 2: completar precio_clp (IVA incluido, entero) y stock ('stock' | 'pedido' | 'consultar') por SKU y la fecha en 'actualizado'. Si precio_clp es null, la tarjeta muestra 'Precio a consultar'.",
+ "actualizado": null,
+ "productos": [
+  {
+   "sku": "U6+",
+   "nombre": "UniFi U6+",
+   "categoria": "wifi",
+   "imagen": "/assets/productos/ubiquiti/u6-plus.webp",
+   "precio_clp": null,
+   "stock": null
+  },
+  {
+   "sku": "U6-Pro",
+   "nombre": "UniFi U6 Pro",
+   "categoria": "wifi",
+   "imagen": "/assets/productos/ubiquiti/u6-pro.webp",
+   "precio_clp": null,
+   "stock": null
+  },
+  {
+   "sku": "U6-Mesh",
+   "nombre": "UniFi U6 Mesh",
+   "categoria": "wifi",
+   "imagen": "/assets/productos/ubiquiti/u6-mesh.webp",
+   "precio_clp": null,
+   "stock": null
+  },
+  {
+   "sku": "U7-Lite",
+   "nombre": "UniFi U7 Lite",
+   "categoria": "wifi",
+   "imagen": "/assets/productos/ubiquiti/u7-lite.webp",
+   "precio_clp": null,
+   "stock": null
+  },
+  {
+   "sku": "U7-LR",
+   "nombre": "UniFi U7 Long-Range",
+   "categoria": "wifi",
+   "imagen": "/assets/productos/ubiquiti/u7-lr.webp",
+   "precio_clp": null,
+   "stock": null
+  },
+  {
+   "sku": "U7-Pro",
+   "nombre": "UniFi U7 Pro",
+   "categoria": "wifi",
+   "imagen": "/assets/productos/ubiquiti/u7-pro.webp",
+   "precio_clp": null,
+   "stock": null
+  },
+  {
+   "sku": "U7-Pro-Max",
+   "nombre": "UniFi U7 Pro Max",
+   "categoria": "wifi",
+   "imagen": "/assets/productos/ubiquiti/u7-pro-max.webp",
+   "precio_clp": null,
+   "stock": null
+  },
+  {
+   "sku": "U7-Outdoor",
+   "nombre": "UniFi U7 Outdoor",
+   "categoria": "wifi",
+   "imagen": "/assets/productos/ubiquiti/u7-outdoor.webp",
+   "precio_clp": null,
+   "stock": null
+  },
+  {
+   "sku": "UX7",
+   "nombre": "UniFi Express 7",
+   "categoria": "gateways",
+   "imagen": "/assets/productos/ubiquiti/ux7.webp",
+   "precio_clp": null,
+   "stock": null
+  },
+  {
+   "sku": "UDR7",
+   "nombre": "UniFi Dream Router 7",
+   "categoria": "gateways",
+   "imagen": "/assets/productos/ubiquiti/udr7.webp",
+   "precio_clp": null,
+   "stock": null
+  },
+  {
+   "sku": "UCG-Ultra",
+   "nombre": "UniFi Cloud Gateway Ultra",
+   "categoria": "gateways",
+   "imagen": "/assets/productos/ubiquiti/ucg-ultra.webp",
+   "precio_clp": null,
+   "stock": null
+  },
+  {
+   "sku": "UCG-Fiber",
+   "nombre": "UniFi Cloud Gateway Fiber",
+   "categoria": "gateways",
+   "imagen": "/assets/productos/ubiquiti/ucg-fiber.webp",
+   "precio_clp": null,
+   "stock": null
+  },
+  {
+   "sku": "UDM-Pro",
+   "nombre": "UniFi Dream Machine Pro",
+   "categoria": "gateways",
+   "imagen": "/assets/productos/ubiquiti/udm-pro.webp",
+   "precio_clp": null,
+   "stock": null
+  },
+  {
+   "sku": "UDM-SE",
+   "nombre": "UniFi Dream Machine SE",
+   "categoria": "gateways",
+   "imagen": "/assets/productos/ubiquiti/udm-se.webp",
+   "precio_clp": null,
+   "stock": null
+  },
+  {
+   "sku": "UDM-Pro-Max",
+   "nombre": "UniFi Dream Machine Pro Max",
+   "categoria": "gateways",
+   "imagen": "/assets/productos/ubiquiti/udm-pro-max.webp",
+   "precio_clp": null,
+   "stock": null
+  },
+  {
+   "sku": "UCK-G2-SSD",
+   "nombre": "UniFi CloudKey+",
+   "categoria": "gateways",
+   "imagen": "/assets/productos/ubiquiti/uck-g2-ssd.webp",
+   "precio_clp": null,
+   "stock": null
+  },
+  {
+   "sku": "USW-Flex-Mini",
+   "nombre": "UniFi Flex Mini",
+   "categoria": "switches",
+   "imagen": "/assets/productos/ubiquiti/usw-flex-mini.webp",
+   "precio_clp": null,
+   "stock": null
+  },
+  {
+   "sku": "USW-Lite-8-PoE",
+   "nombre": "UniFi Lite 8 PoE",
+   "categoria": "switches",
+   "imagen": "/assets/productos/ubiquiti/usw-lite-8-poe.webp",
+   "precio_clp": null,
+   "stock": null
+  },
+  {
+   "sku": "USW-Lite-16-PoE",
+   "nombre": "UniFi Lite 16 PoE",
+   "categoria": "switches",
+   "imagen": "/assets/productos/ubiquiti/usw-lite-16-poe.webp",
+   "precio_clp": null,
+   "stock": null
+  },
+  {
+   "sku": "USW-24",
+   "nombre": "UniFi Standard 24",
+   "categoria": "switches",
+   "imagen": "/assets/productos/ubiquiti/usw-24.webp",
+   "precio_clp": null,
+   "stock": null
+  },
+  {
+   "sku": "USW-24-POE",
+   "nombre": "UniFi Standard 24 PoE",
+   "categoria": "switches",
+   "imagen": "/assets/productos/ubiquiti/usw-24-poe.webp",
+   "precio_clp": null,
+   "stock": null
+  },
+  {
+   "sku": "USW-48-POE",
+   "nombre": "UniFi Standard 48 PoE",
+   "categoria": "switches",
+   "imagen": "/assets/productos/ubiquiti/usw-48-poe.webp",
+   "precio_clp": null,
+   "stock": null
+  },
+  {
+   "sku": "USW-Pro-Max-24-PoE",
+   "nombre": "UniFi Pro Max 24 PoE",
+   "categoria": "switches",
+   "imagen": "/assets/productos/ubiquiti/usw-pro-max-24-poe.webp",
+   "precio_clp": null,
+   "stock": null
+  },
+  {
+   "sku": "USW-Pro-Max-48-PoE",
+   "nombre": "UniFi Pro Max 48 PoE",
+   "categoria": "switches",
+   "imagen": "/assets/productos/ubiquiti/usw-pro-max-48-poe.webp",
+   "precio_clp": null,
+   "stock": null
+  },
+  {
+   "sku": "UVC-G6-Bullet",
+   "nombre": "UniFi Protect G6 Bullet",
+   "categoria": "camaras",
+   "imagen": "/assets/productos/ubiquiti/uvc-g6-bullet.webp",
+   "precio_clp": null,
+   "stock": null
+  },
+  {
+   "sku": "UVC-G6-Turret",
+   "nombre": "UniFi Protect G6 Turret",
+   "categoria": "camaras",
+   "imagen": "/assets/productos/ubiquiti/uvc-g6-turret.webp",
+   "precio_clp": null,
+   "stock": null
+  },
+  {
+   "sku": "UVC-G5-Turret-Ultra",
+   "nombre": "UniFi Protect G5 Turret Ultra",
+   "categoria": "camaras",
+   "imagen": "/assets/productos/ubiquiti/uvc-g5-turret-ultra.webp",
+   "precio_clp": null,
+   "stock": null
+  },
+  {
+   "sku": "UNVR",
+   "nombre": "UniFi Network Video Recorder",
+   "categoria": "camaras",
+   "imagen": "/assets/productos/ubiquiti/unvr.webp",
+   "precio_clp": null,
+   "stock": null
+  },
+  {
+   "sku": "LBE-M5-23",
+   "nombre": "airMAX LiteBeam M5",
+   "categoria": "enlaces",
+   "imagen": "/assets/productos/ubiquiti/lbe-m5-23.webp",
+   "precio_clp": null,
+   "stock": null
+  },
+  {
+   "sku": "LBE-5AC-Gen2",
+   "nombre": "airMAX LiteBeam 5AC Gen2",
+   "categoria": "enlaces",
+   "imagen": "/assets/productos/ubiquiti/litebeam-5ac.webp",
+   "precio_clp": null,
+   "stock": null
+  },
+  {
+   "sku": "Loco5AC",
+   "nombre": "airMAX NanoStation 5AC Loco",
+   "categoria": "enlaces",
+   "imagen": "/assets/productos/ubiquiti/loco5ac.webp",
+   "precio_clp": null,
+   "stock": null
+  },
+  {
+   "sku": "LAP-120",
+   "nombre": "airMAX LiteAP 120",
+   "categoria": "enlaces",
+   "imagen": "/assets/productos/ubiquiti/lap-120.webp",
+   "precio_clp": null,
+   "stock": null
+  }
+ ]
+}
