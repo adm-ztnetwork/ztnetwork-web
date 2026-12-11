@@ -19,13 +19,23 @@
     });
   });
 
-  // Botón "Cotizar": deja elegido el producto en el formulario
-  var sel = document.getElementById("ub-prod");
-  document.querySelectorAll(".ub-q").forEach(function (b) {
-    b.addEventListener("click", function () {
-      if (sel) sel.value = b.getAttribute("data-sku");
+  // Galería del detalle: miniaturas y visor ampliado
+  var gal = document.getElementById("ub-gal"), lb = document.getElementById("ub-lb");
+  if (gal) {
+    var main = gal.querySelector(".ub-main img");
+    gal.querySelectorAll(".ub-th").forEach(function (t) {
+      t.addEventListener("click", function () {
+        gal.querySelectorAll(".ub-th").forEach(function (x) { x.classList.toggle("on", x === t); });
+        main.src = t.getAttribute("data-src");
+      });
     });
-  });
+    if (lb) {
+      var lbi = lb.querySelector("img");
+      gal.querySelector(".ub-main").addEventListener("click", function () { lbi.src = main.src; lb.hidden = false; });
+      lb.addEventListener("click", function (ev) { if (ev.target !== lbi) lb.hidden = true; });
+      document.addEventListener("keydown", function (ev) { if (ev.key === "Escape") lb.hidden = true; });
+    }
+  }
 
   // Precios (v2): si el JSON trae precio_clp, se muestra en la tarjeta
   function clp(n) { return "$" + String(Math.round(n)).replace(/\B(?=(\d{3})+(?!\d))/g, "."); }
@@ -36,13 +46,13 @@
       if (!d || !d.productos) return;
       d.productos.forEach(function (p) {
         if (p.precio_clp == null) return;
-        var el = document.querySelector('[data-price-for="' + p.sku + '"]');
-        if (!el) return;
-        el.classList.add("has");
-        el.textContent = clp(p.precio_clp);
-        var em = document.createElement("em");
-        em.textContent = "IVA incl." + (p.stock && ST[p.stock] ? " · " + ST[p.stock] : "");
-        el.appendChild(em);
+        document.querySelectorAll('[data-price-for="' + p.sku + '"]').forEach(function (el) {
+          el.classList.add("has");
+          el.textContent = clp(p.precio_clp);
+          var em = document.createElement("em");
+          em.textContent = "IVA incl." + (p.stock && ST[p.stock] ? " · " + ST[p.stock] : "");
+          el.appendChild(em);
+        });
       });
     })
     .catch(function () {});
