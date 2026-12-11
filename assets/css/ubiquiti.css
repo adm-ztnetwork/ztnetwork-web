@@ -1,5 +1,5 @@
 /* /ubiquiti: catálogo de equipos Ubiquiti (v1 sin precios, v2 con precios desde assets/data/ubiquiti.json) */
-.ub-logo{height:36px;width:auto}
+.ub-logo{height:54px;width:auto}
 .ub-bar{position:sticky;top:var(--tbh,89px);z-index:15;background:rgba(5,11,26,.9);backdrop-filter:blur(10px);border-bottom:1px solid var(--bd)}
 .ub-chips{display:flex;gap:8px;overflow-x:auto;padding:12px 0;scrollbar-width:none}
 .ub-chips::-webkit-scrollbar{display:none}

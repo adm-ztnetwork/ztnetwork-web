@@ -320,7 +320,7 @@ a{color:inherit;text-decoration:none}
 
 /* Ubiquiti */
 .tb-nav .n-ub{--nc:#006FFF}
-.pt2-logo img[src*="ubiquiti"]{max-height:30px}
+.pt2-logo img[src*="ubiquiti"]{max-height:42px}
 /* móvil: el formulario no debe ensanchar la página */
 .q-wrap>*{min-width:0}
 .qf select,.qf input,.qf textarea{max-width:100%;min-width:0}
